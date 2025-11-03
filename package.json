@@ -1,0 +1,32 @@
+{
+  "name": "youtube-automation-gemini-veo",
+  "version": "1.0.0",
+  "description": "YouTube automation dengan video AI dari Gemini Veo dan auto upload harian",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "generate": "node src/generate-video.js",
+    "upload": "node src/upload-video.js",
+    "schedule": "node src/scheduler.js",
+    "test": "node src/test-setup.js"
+  },
+  "keywords": [
+    "youtube",
+    "automation",
+    "gemini",
+    "veo",
+    "ai",
+    "video"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "googleapis": "^144.0.0",
+    "node-cron": "^3.0.3",
+    "form-data": "^4.0.0"
+  }
+}
